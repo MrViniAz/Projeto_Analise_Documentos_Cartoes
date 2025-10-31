@@ -13,7 +13,8 @@ Este projeto foi desenvolvido em Python utilizando Streamlit para criar uma inte
 
 O app apresenta um campo para anexar imagens. Após o upload, os dados do cartão são lidos e apresentados de forma validada:
 
-![Exemplo de upload e validação](CAMINHO/DA/IMAGEM.png)
+<img width="752" height="815" alt="image" src="https://github.com/user-attachments/assets/cfbc0a0e-138b-4bd2-8299-8ac67958f91b" />
+
 <!-- Substitua pelo caminho correto da imagem real ou por um link -->
 
 ```
